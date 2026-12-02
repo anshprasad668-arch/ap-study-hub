@@ -65,7 +65,7 @@ function openChapter(ch){
   lectures.forEach((lecture, i) => {
     const item = typeof lecture === "string" ? { title: "Lecture " + (i+1), videoUrl: lecture, notesUrl: "" } : lecture;
     const row = document.createElement("div"); row.className = "lecture-item";
-    row.innerHTML = `<div class="lecture-main"><button class="lecture-play" aria-label="Play ${item.title}">▶</button><span class="lecture-text"><b>${item.title}</b><small>${item.videoUrl ? "Video link added" : "Video URL not added"}</small></span><button class="watch-btn">Watch</button></div><a class="lecture-notes ${item.notesUrl ? "" : "missing"}" href="${item.notesUrl || "#"}" target="_blank" rel="noopener">▤ &nbsp; ${item.notesUrl ? "Open lecture notes PDF ↗" : "Notes PDF URL not added"}</a>`;
+    row.innerHTML = `<div class="lecture-main"><button class="lecture-play" aria-label="Play ${item.title}">▶</button><span class="lecture-text"><b>${item.title}</b><small>${item.videoUrl ? "Video link added" : "Video URL not added"}</small></span><button class="watch-btn">Watch</button></div><a class="lecture-notes ${item.notesUrl ? "" : "missing"}" href="${item.notesUrl || "#"}" target="_blank" rel="noopener">▤ &nbsp; ${item.notesUrl ? "Open lecture notes PDF ↗" : "Notes PDF  not added"}</a>`;
     const play = () => openPlayer(item.title, item.videoUrl || "");
     row.querySelector(".lecture-play").addEventListener("click", play);
     row.querySelector(".watch-btn").addEventListener("click", play);
