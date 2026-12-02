@@ -30,7 +30,7 @@ const STUDY_CONTENT = {
       { no: 7, title: "Work, Energy, and Simple Machines", count: 7 },
       { no: 8, title: "Journey Inside the Atom", count: 7 },
       { no: 9, title: "Atomic Foundations of Matter", count: 5, revision: true },
-      { no: 10, title: "Sound Waves: Characteristics and Applications", count: null },
+      { no: 10, title: "Sound Waves: Characteristics and Applications", count: 4 },
       { no: 11, title: "Reproduction: How Life Continues", count: 6 },
       { no: 12, title: "Patterns in Life: Diversity and Classification", count: 9 },
       { no: 13, title: "Earth as a System: Energy, Matter, and Life", count: null }
@@ -154,9 +154,18 @@ const CHAPTER_LINKS = {
   // One lecture slot is provided; add more lecture objects if needed.
   10: {
     lectures: [
-      { title: "Lecture 1", videoUrl: "", notesUrl: "" }
+      { title: "Lecture 1", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4933726/179552675127188210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//3726775_125_1-24.pdf" }
     ],
-    dppUrl: ""
+     lectures: [
+      { title: "Lecture 2", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4934753/179562208339668210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6597918_161_1%20%281%29.pdf" }
+    ],
+     lectures: [
+      { title: "Lecture 3", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4939142/179604243279288210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//331011_161_1%20%282%29.pdf" }
+    ],
+     lectures: [
+      { title: "Lecture 4", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1682480_161_1%20%283%29.pdf" }
+    ],
+    dppUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//7782514_161_Sound%20class%209%20ACP%20%28Prashant%20Kirad%29.pdf"
   },
 
   // CHAPTER 11 — Reproduction: How Life Continues (6 lectures)
