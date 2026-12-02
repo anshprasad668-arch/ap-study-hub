@@ -100,7 +100,7 @@ const CHAPTER_LINKS = {
   // CHAPTER 6 — How Forces Affect Motion (5 lectures)
   6: {
     lectures: [
-      { title: "Lecture 1", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4837363/17869704307https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//7209795_148_1.pdf" },
+      { title: "Lecture 1", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4837363/178697043076558210315/index_4.m3u8", notesUrl:"https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//7209795_148_1.pdf"},
       { title: "Lecture 2", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4838397/178705658126408210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6089827_145_L2%20How%20Forces%20Affect%20Motion%20cLASS%209TH%20%282%29-compressed%20%281%29.pdf" },
       { title: "Lecture 3", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4839783/178715334549088210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//5923326_145_1.pdf" },
       { title: "Lecture 4", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4844449/178757509328858210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6511303_145_L4%20How%20Forces%20Affect%20Motion%20cLASS%209TH-compressed.pdf" },
