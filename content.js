@@ -157,17 +157,17 @@ const CHAPTER_LINKS = {
       title: "Lecture 4",
       videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8",
       notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1682480_161_1%20%283%29.pdf"
-    }
+    },
    {
       title: "Lecture 4",
       videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8",
       notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1682480_161_1%20%283%29.pdf"
-    }
+    },
       {
       title: "Lecture 4",
       videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8",
       notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1682480_161_1%20%283%29.pdf"
-    }
+    },
     {
       title: "Lecture 4",
       videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8",
