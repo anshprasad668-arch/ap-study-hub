@@ -151,23 +151,31 @@ const CHAPTER_LINKS = {
   },
 
   // CHAPTER 10 — Sound Waves: Characteristics and Applications
-  // One lecture slot is provided; add more lecture objects if needed.
-  10: {
-    lectures: [
-      { title: "Lecture 1", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4933726/179552675127188210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//3726775_125_1-24.pdf" }
-    ],
-     lectures: [
-      { title: "Lecture 2", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4934753/179562208339668210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6597918_161_1%20%281%29.pdf" }
-    ],
-     lectures: [
-      { title: "Lecture 3", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4939142/179604243279288210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//331011_161_1%20%282%29.pdf" }
-    ],
-     lectures: [
-      { title: "Lecture 4", videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8", notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1682480_161_1%20%283%29.pdf" }
-    ],
-    dppUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//7782514_161_Sound%20class%209%20ACP%20%28Prashant%20Kirad%29.pdf"
-  },
-
+10: {
+  lectures: [
+    {
+      title: "Lecture 1",
+      videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4933726/179552675127188210315/index_4.m3u8",
+      notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//3726775_125_1-24.pdf"
+    },
+    {
+      title: "Lecture 2",
+      videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4934753/179562208339668210315/index_4.m3u8",
+      notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6597918_161_1%20%281%29.pdf"
+    },
+    {
+      title: "Lecture 3",
+      videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4939142/179604243279288210315/index_4.m3u8",
+      notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//331011_161_1%20%282%29.pdf"
+    },
+    {
+      title: "Lecture 4",
+      videoUrl: "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4940067/179612878498658210315/index_4.m3u8",
+      notesUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1682480_161_1%20%283%29.pdf"
+    }
+  ],
+  dppUrl: "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//7782514_161_Sound%20class%209%20ACP%20%28Prashant%20Kirad%29.pdf"
+},
   // CHAPTER 11 — Reproduction: How Life Continues (6 lectures)
   11: {
     lectures: [
