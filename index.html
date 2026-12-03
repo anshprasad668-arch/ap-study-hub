@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101a35" />
+  <meta name="description" content="AP Study HUB helps Class 9 students learn with chapter-wise lectures, notes and practice resources for AARAMBH 26-27." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="author" content="Ansh Prasad" />
+  <meta property="og:title" content="AP Study HUB | Class 9 Learning" />
+  <meta property="og:description" content="Chapter-wise learning with lectures, notes and practice resources." />
+  <meta property="og:type" content="website" />
+  <title>AP Study HUB | Class 9 Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="aarambh-batch.webp" type="image/webp">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="homeBrand" aria-label="Go to home">
+        <span class="brand-mark logo-slot"><img src="Cinematic Tech Portrait of a Young Student.png" alt="AP Study HUB logo placeholder" /></span>
+        <span><b>AP Study HUB</b><small> Founder Ansh Prasad </small></span>
+      </button>
+      <div class="top-actions">
+        <span class="session-pill"><i></i> AARAMBH 26-27</span>
+        <button class="icon-btn" id="homeBtn" title="Home" aria-label="Home">⌂</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="homePage" class="page active">
+        <div class="batch-tabs">
+          <button class="batch-tab active" id="allBatchesTab">All Batches <span>1</span></button>
+          <button class="batch-tab" id="myBatchesTab">My Batches <span id="myBatchCount">0</span></button>
+        </div>
+        <div class="batch-grid" id="batchGrid">
+          <article class="batch-card">
+            <div class="batch-photo">
+              <img src="aarambh-batch.webp" alt="AARAMBH 2.0 Class 9 batch" />
+              <span class="new-batch">NEW BATCH</span>
+              <span class="language-tag">Hinglish</span>
+            </div>
+            <div class="batch-info">
+              <h2>AARAMBH 2.0 9th BATCH 26-27</h2>
+              <p>♙ &nbsp;Complete Batch Lectures &amp; Notes</p>
+              <p>▢ &nbsp;Full Access • Watch Anytime</p>
+              <div class="batch-price"><strong>FREE</strong><span>100% Free</span></div>
+              <div class="batch-actions">
+                <button class="study-now" id="batchStudyBtn">♧ &nbsp;Study Now</button>
+                <button class="enroll-btn" id="enrollBtn">Enroll &nbsp;♧</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="batch-empty" id="myBatchEmpty" hidden>You haven't enrolled in any batch yet. Go to All Batches and enroll in AARAMBH 2.0.</div>
+
+        <section class="about-section" id="aboutAP" aria-labelledby="aboutTitle">
+          <div class="about-heading">
+            <span class="section-kicker">THE PERSON BEHIND THE PROJECT</span>
+            <h2 id="aboutTitle">About <span>AP Study HUB</span></h2>
+            <p>Built to make chapter-wise learning simpler, organised and accessible.</p>
+          </div>
+          <div class="founder-card">
+            <div class="founder-avatar" aria-hidden="true">AP</div>
+            <div class="founder-copy">
+              <span class="founder-role">FOUNDER & CREATOR</span>
+              <h3>Ansh Prasad</h3>
+              <p>Founder of <strong>AP Web Designer</strong>, working on web design, AI and technology projects. AP Study HUB is built as a focused learning space for students.</p>
+              <a class="founder-contact" href="mailto:apwebdesigner271@gmail.com">Contact by email ↗</a>
+            </div>
+          </div>
+          <div class="project-heading"><h3>My websites & projects</h3><span>AP Web Designer</span></div>
+          <div class="project-grid">
+            <a class="project-card" href="https://anshprasad668-arch.github.io/ap-web-designer/" target="_blank" rel="noopener noreferrer">
+              <span class="project-icon">✦</span><span class="project-card-copy"><b>AP Web Designer</b><small>Web design, AI & technology</small></span><span class="project-arrow">↗</span>
+            </a>
+            <a class="project-card" href="https://anshprasad668-arch.github.io/Prince-Pharma-Bihar-Saran/" target="_blank" rel="noopener noreferrer">
+              <span class="project-icon project-icon-green">✚</span><span class="project-card-copy"><b>Prince Pharma</b><small>Business website project</small></span><span class="project-arrow">↗</span>
+            </a>
+            <a class="project-card" href="https://github.com/anshprasad668-arch/ap-web-designer" target="_blank" rel="noopener noreferrer">
+              <span class="project-icon project-icon-dark">⌘</span><span class="project-card-copy"><b>GitHub project</b><small>AP Web Designer source repository</small></span><span class="project-arrow">↗</span>
+            </a>
+            <a class="project-card" href="https://www.instagram.com/apwebdesigner_official/" target="_blank" rel="noopener noreferrer">
+              <span class="project-icon project-icon-pink">◎</span><span class="project-card-copy"><b>Instagram</b><small>@apwebdesigner_official</small></span><span class="project-arrow">↗</span>
+            </a>
+            <div class="project-card project-card-soon">
+              <span class="project-icon project-icon-ai">✧</span><span class="project-card-copy"><b>AP AI Website Maker</b><small>Website-generation project · In development</small></span><span class="coming-soon">SOON</span>
+            </div>
+          </div>
+        </section>
+        <div class="ad-slot" aria-label="Advertisement space"><span>Advertisement</span><small>Ad space reserved — ads will appear here after an ad network approves the site and its publisher code is added.</small></div>
+        <div class="bottom-brand">MADE FOR LEARNERS <span>•</span> AP STUDY HUB</div>
+      </section>
+
+      <section id="aboutPage" class="page legal-page">
+        <button class="back-link" data-back="homePage">← Back to home</button>
+        <div class="page-heading"><span class="section-kicker">OUR PURPOSE</span><h1>About <span>AP Study HUB</span></h1></div>
+        <article class="legal-card">
+          <h2>What this website offers</h2>
+          <p>AP Study HUB is an educational project created to organise study material for learners. It provides subject and chapter navigation, lecture links, notes and practice resources for the AARAMBH 26-27 learning batch.</p>
+          <h2>Who creates it</h2>
+          <p>AP Study HUB is created and maintained by Ansh Prasad under the AP Web Designer project. The aim is to make learning resources easier to find and use on desktop and mobile devices.</p>
+          <h2>Content and third-party resources</h2>
+          <p>Some videos and PDF resources are embedded or linked from external hosting providers. Those resources may be controlled by their respective owners. We do not claim ownership of third-party material. If you believe material is used without permission, contact us so it can be reviewed.</p>
+          <p>We aim to keep links and learning information useful and accurate, but availability can change and educational content should be checked against your school syllabus and teacher's guidance.</p>
+        </article>
+      </section>
+
+      <section id="contactPage" class="page legal-page">
+        <button class="back-link" data-back="homePage">← Back to home</button>
+        <div class="page-heading"><span class="section-kicker">WE'RE HERE TO HELP</span><h1>Contact <span>Us</span></h1><p>Report a broken link, suggest a correction or ask a question about AP Study HUB.</p></div>
+        <article class="legal-card">
+          <h2>Contact the website creator</h2>
+          <p><strong>AP Study HUB — Ansh Prasad</strong></p>
+          <p>Email: <a href="mailto:apwebdesigner271@gmail.com">apwebdesigner271@gmail.com</a></p>
+          <p>When reporting a problem, include the subject, chapter, lecture number and a short description. Do not send passwords or sensitive personal information.</p>
+          <a class="primary-btn contact-email" href="mailto:apwebdesigner271@gmail.com?subject=AP%20Study%20HUB%20website%20feedback">Email us ↗</a>
+        </article>
+      </section>
+
+      <section id="privacyPage" class="page legal-page">
+        <button class="back-link" data-back="homePage">← Back to home</button>
+        <div class="page-heading"><span class="section-kicker">YOUR INFORMATION</span><h1>Privacy <span>Policy</span></h1><p>Last updated: 3 December 2026</p></div>
+        <article class="legal-card">
+          <p>This policy explains how AP Study HUB handles information when you visit this website.</p>
+          <h2>Information stored on your device</h2>
+          <p>The website may use your browser's local storage to remember batch enrolment selection and learning progress. This information is stored in your browser and is not currently synchronised to an account or our server. Clearing browser data may remove it.</p>
+          <h2>Cookies, analytics and advertising</h2>
+          <p>At present, this build does not include a website analytics service or an active advertising tag. If Google AdSense or another advertising provider is added in the future, that provider may use cookies or similar technologies to serve, measure and personalise ads, subject to its own policies and your applicable consent choices. This policy must be updated to describe the services actually enabled before advertising begins.</p>
+          <h2>Third-party content and links</h2>
+          <p>Lecture videos, PDF notes, fonts and other resources may load from third-party services. Those providers may receive technical information such as your IP address and browser details when your device requests their content. Their privacy policies apply to their services.</p>
+          <h2>Children's privacy</h2>
+          <p>This is an educational website that may be used by school students. Do not submit personal or sensitive information. Parents or guardians can contact us with privacy concerns.</p>
+          <h2>Data security and retention</h2>
+          <p>We do not currently operate user accounts or a website database for student profiles. Device-local progress remains in your browser until you clear it. No internet service can be guaranteed completely secure.</p>
+          <h2>Policy updates and contact</h2>
+          <p>We may update this policy when website features or advertising services change. For privacy questions, email <a href="mailto:apwebdesigner271@gmail.com">apwebdesigner271@gmail.com</a>.</p>
+        </article>
+      </section>
+
+      <section id="termsPage" class="page legal-page">
+        <button class="back-link" data-back="homePage">← Back to home</button>
+        <div class="page-heading"><span class="section-kicker">PLEASE READ</span><h1>Terms &amp; <span>Conditions</span></h1><p>Last updated: 3 December 2026</p></div>
+        <article class="legal-card">
+          <h2>Using this website</h2>
+          <p>AP Study HUB is provided as an educational resource. You may use it for personal, non-commercial learning. Do not misuse the website, attempt to disrupt its operation, or use it to violate another person's rights.</p>
+          <h2>Educational material</h2>
+          <p>We try to keep chapter listings and resource links helpful, but we do not guarantee that every link, video, note or answer will always be available, error-free or suitable for every syllabus. Use your teacher's instructions and official learning materials as the final reference.</p>
+          <h2>Third-party material</h2>
+          <p>Some resources are hosted by third parties. Their availability, content and terms are controlled by those providers. Do not download, redistribute or reuse material unless you have permission from its rights holder.</p>
+          <h2>Intellectual property</h2>
+          <p>The AP Study HUB name, original interface and original website code belong to their respective creators. Third-party names, logos and learning resources remain the property of their owners.</p>
+          <h2>Availability and changes</h2>
+          <p>Features may change or be temporarily unavailable. The website is provided on an “as available” basis to the extent permitted by applicable law.</p>
+          <h2>Contact</h2>
+          <p>Questions about these terms can be sent to <a href="mailto:apwebdesigner271@gmail.com">apwebdesigner271@gmail.com</a>.</p>
+        </article>
+      </section>
+
+      <section id="subjectsPage" class="page">
+        <button class="back-link" data-back="homePage">← Back to home</button>
+        <div class="page-heading"><span class="section-kicker">AARAMBH 26-27</span><h1>Choose your <span>subject</span></h1><p>Select a subject to explore its chapters and lectures.</p></div>
+        <div class="subject-grid" id="subjectGrid"></div>
+      </section>
+
+      <section id="chaptersPage" class="page">
+        <button class="back-link" data-back="subjectsPage">← All subjects</button>
+        <div class="page-heading compact"><span class="section-kicker" id="subjectEyebrow">SUBJECT</span><h1 id="chaptersTitle">Chapters</h1><p id="subjectBookMeta">Choose a chapter to view its lectures, DPP and notes.</p></div>
+        <div class="chapter-list" id="chapterList"></div>
+      </section>
+
+      <section id="chapterPage" class="page">
+        <button class="back-link" data-back="chaptersPage">← Back to chapters</button>
+        <div class="page-heading compact"><span class="section-kicker" id="chapterSubject">SCIENCE</span><h1 id="chapterTitle">Chapter title</h1><p id="chapterMeta"></p></div>
+        <div class="study-layout">
+          <div class="lecture-panel">
+            <div class="panel-heading"><div><span class="section-kicker">LEARN STEP BY STEP</span><h2>Video lectures</h2></div><span class="count-chip" id="lectureCount">0 lectures</span></div>
+            <div id="lectureList" class="lecture-list"></div>
+          </div>
+          <aside class="resources-panel">
+            <span class="section-kicker">CHAPTER RESOURCES</span><h2>Practice & revise</h2>
+            <a class="resource-card" id="dppLink" href="#" target="_blank" rel="noopener"><span class="resource-icon orange">✎</span><span><b>DPP</b><small>Daily Practice Problems · PDF</small></span><strong>↗</strong></a>
+            <p class="resource-hint">One DPP PDF is available for the whole chapter. Individual lecture notes appear below each lecture.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="playerPage" class="page">
+        <button class="back-link" data-back="chapterPage">← Back to chapter</button>
+        <div class="page-heading compact"><span class="section-kicker" id="playerChapter"></span><h1 id="playerTitle">Lecture</h1></div>
+        <div class="player-wrap">
+          <div class="video-frame" id="videoFrame">
+            <video id="videoPlayer" controls controlsList="nodownload noplaybackrate noremoteplayback" playsinline preload="none" disablepictureinpicture></video>
+            <div class="video-empty" id="videoEmpty"><div class="play-emblem">▶</div><h3 id="videoMessageTitle">Lecture video link not added yet</h3><p id="videoMessageText">Add a video URL for this lecture in <code>content.js</code>.</p></div>
+            <div class="hold-speed" id="holdSpeed">2× SPEED</div>
+          </div>
+          <div class="player-toolbar">
+            <span id="playerStatus">▶ Ready to learn</span>
+            <div class="player-actions">
+              <div class="player-control-group">
+                <label class="quality-label" for="qualitySelect">Quality</label>
+                <select id="qualitySelect" class="quality-select" aria-label="Video quality"><option value="auto">Auto</option></select>
+              </div>
+              <div class="player-control-group">
+                <label class="quality-label" for="playbackRateSelect">Speed</label>
+                <select id="playbackRateSelect" class="quality-select" aria-label="Playback speed">
+                  <option value="0.5">0.5×</option>
+                  <option value="0.75">0.75×</option>
+                  <option value="1" selected>1×</option>
+                  <option value="1.25">1.25×</option>
+                  <option value="1.5">1.5×</option>
+                  <option value="1.75">1.75×</option>
+                  <option value="2">2×</option>
+                </select>
+              </div>
+              <button class="secondary-btn" id="fullscreenBtn">⛶ Full screen</button>
+            </div>
+          </div>
+          <div class="player-tip">Shortcuts: Space = play/pause · ←/→ = seek 5 sec · Choose 0.5×–2× speed · Hold video = temporary 2× · F = fullscreen</div>
+          <div class="below-player-actions">
+            <button class="notes-toggle" id="notesToggle" type="button">▤ &nbsp; Lecture notes <span>＋</span></button>
+            <label class="complete-toggle"><input type="checkbox" id="lectureComplete"> <span>Mark lecture as completed</span></label>
+          </div>
+          <div class="notes-drawer" id="notesDrawer" hidden>
+            <div class="notes-drawer-head"><div><b>Lecture notes</b><small>Open the PDF alongside your learning</small></div><a id="playerNotesLink" href="#" target="_blank" rel="noopener">Open PDF ↗</a></div>
+            <iframe id="notesFrame" title="Lecture notes PDF" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>© 2026 AP Study HUB</span>
+      <nav aria-label="Footer navigation">
+        <button data-page="aboutPage">About Us</button>
+        <button data-page="contactPage">Contact Us</button>
+        <button data-page="privacyPage">Privacy Policy</button>
+        <button data-page="termsPage">Terms &amp; Conditions</button>
+      </nav>
+      <span>AARAMBH 26-27 <b>•</b> created by Ansh Prasad</span>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

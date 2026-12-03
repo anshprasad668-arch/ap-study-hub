@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">AP Study HUB logo placeholder</title>
+  <desc id="desc">Replace this file with your own AP Study HUB logo image.</desc>
+  <rect x="2" y="2" width="92" height="92" rx="23" fill="#f4f3ff" stroke="#8d84e8" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M26 62 40 31h7l14 31h-9l-3-8H37l-3 8zm14-15h6l-3-8z" fill="#6258d0"/>
+  <path d="M62 33h10c8 0 13 5 13 12s-5 12-13 12h-2v5h-8zm8 17h2c3 0 5-2 5-5s-2-5-5-5h-2z" fill="#1c2946"/>
+  <text x="48" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#6258d0" letter-spacing="1">ADD LOGO</text>
+</svg>
